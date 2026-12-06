@@ -1,0 +1,20 @@
+{
+  "name": "url_matcher",
+  "package": "url-matcher",
+  "version": "1.0.0",
+  "title": "مكتبة url_matcher — مكتبة url_matcher للغة APL للغة APL",
+  "description": "مكتبة url_matcher للغة APL. كلمات عربية للغة APL تلف حزمة url_matcher.",
+  "entry": "url_matcher_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "url-matcher"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "url_matcher"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-url_matcher"
+}
